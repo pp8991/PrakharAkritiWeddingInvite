@@ -1,4 +1,0 @@
-Place your licensed wedding song here and name it exactly:
-wedding-song.mp3
-
-The website plays it after a visitor taps "Play music" (browsers generally block automatic audio playback).
