@@ -1,2 +1,0 @@
-Place your photos in this folder using the exact filenames listed in ../ASSETS-README.md.
-Do not rename the files unless you also update src/data/wedding.ts.
