@@ -7,14 +7,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Akriti & Prakhar — Shubh Vivah",
     description: "एक पवित्र बंधन, एक सुंदर शुरुआत",
-    images: [{ url: "/images/preview.jpg", width: 1200, height: 630, alt: "Akriti & Prakhar Wedding Invitation" }],
+    images: [{ url: "/preview.jpg", width: 1200, height: 630, alt: "Akriti & Prakhar Wedding Invitation" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Akriti & Prakhar — Shubh Vivah",
     description: "एक पवित्र बंधन, एक सुंदर शुरुआत",
-    images: ["/images/preview.jpg"],
+    images: ["/preview.jpg"],
   },
 };
 
