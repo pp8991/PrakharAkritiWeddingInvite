@@ -1,56 +1,92 @@
 export type EventKey = "mehndi" | "engagement" | "haldi" | "wedding" | "reception";
-
+ 
+export interface WeddingEvent {
+  key: EventKey;
+  title: string;
+  date: string;
+  time: string;
+  venue: string;
+  location: string;
+  dressCode: string;
+  note: string;
+  image: string;
+  mapUrl: string;
+}
+ 
 export const wedding = {
   groom: "Prakhar",
   bride: "Akriti",
-  groomParents: "Santosh Pandey & Uma Pandey",
-  brideParents: "Supid Tiwari & Meenu Tiwari",
-  venue: "Riddhi Siddhi Resort, Prayagraj, Uttar Pradesh",
+  groomParents: "Mrs. Uma Pandey & Mr. Santosh Pandey",
+  brideParents: "Mrs. Minu Tiwari & Mr. Sudip Tiwari",
+  groomTitle: "S/O",
+  brideTitle: "D/O",
+  venue: "Riddhi Siddhi Resort & Banquet, Prayagraj, Uttar Pradesh",
   hashtag: "#PrAkriti",
+  weddingDate: "2027-02-22T18:30:00",
   events: {
     mehndi: {
       key: "mehndi" as EventKey,
-      title: "Mehndi",
+      title: "Mehndi Ceremony",
       date: "21 February 2027",
-      time: "As per family programme",
-      note: "A celebration of colours, music and beautiful beginnings.",
-      image: "/images/event-mehndi.jpg"
+      time: "4:00 PM Onwards",
+      venue: "Riddhi Siddhi Resorts",
+      location: "Prayagraj",
+      dressCode: "Vibrant Greens & Floral Hues",
+      note: "Let the colours of mehndi paint our hearts with love and joy as we begin this beautiful celebration.",
+      image: "/images/event-mehndi.jpg",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
     },
     engagement: {
       key: "engagement" as EventKey,
-      title: "Engagement & Sangeet",
+      title: "Engagement",
       date: "21 February 2027",
-      time: "As per family programme",
-      note: "An evening of celebration as two hearts and families come together.",
-      image: "/images/event-engagement.jpg"
+      time: "8:00 PM Onwards",
+      venue: "Riddhi Siddhi Resorts",
+      location: "Prayagraj",
+      dressCode: "Formal Suits & Cocktail Gowns",
+      note: "An evening of celebration as two hearts and families come together with rings and blessings.",
+      image: "/images/event-engagement.jpg",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
     },
     haldi: {
       key: "haldi" as EventKey,
-      title: "Haldi",
+      title: "Haldi Ceremony",
       date: "22 February 2027",
-      time: "Morning",
-      note: "With love, laughter and the blessings of our loved ones.",
-      image: "/images/event-haldi.jpg"
+      time: "10:00 AM Onwards",
+      venue: "Swimming Pool Area, Riddhi Siddhi Resorts",
+      location: "Prayagraj",
+      dressCode: "South Indian Attire",
+      note: "A South Indian twist on our North Indian celebrations! Get ready for haldi hues and marigold magic \u{1F33C}\u{1F49B}",
+      image: "/images/event-haldi.jpg",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
     },
     wedding: {
       key: "wedding" as EventKey,
-      title: "Vivah Sanskar",
+      title: "Vivaah Sanskar",
       date: "22 February 2027",
-      time: "Evening",
-      note: "Together with our families, we invite you to bless our sacred union.",
-      image: "/images/event-wedding.jpg"
+      time: "6:30 PM Onwards",
+      venue: "Riddhi Siddhi Resorts",
+      location: "Prayagraj",
+      dressCode: "Traditional Royal Indian Wear",
+      note: "With Vedic rituals and seven sacred pheras, two souls become one in the presence of Agni Dev.",
+      image: "/images/event-wedding.jpg",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
     },
     reception: {
       key: "reception" as EventKey,
       title: "Reception",
       date: "28 February 2027",
-      time: "Time to be announced",
-      note: "Join us for an evening of blessings, joy and celebration.",
-      image: "/images/event-reception.jpg"
+      time: "7:00 PM Onwards",
+      venue: "Shri Shyam Marriage Hall",
+      location: "Azamgarh",
+      dressCode: "Elegant Festive Wear",
+      note: "Join us for an evening of blessings, joy and celebration as we begin our new journey together.",
+      image: "/images/event-reception.jpg",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Shri+Shyam+Marriage+Hall+Azamgarh"
     }
-  }
+  } as Record<EventKey, WeddingEvent>
 };
-
+ 
 export const variants = {
   main: {
     label: "Main Event",
