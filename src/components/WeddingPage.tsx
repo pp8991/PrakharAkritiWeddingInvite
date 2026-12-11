@@ -248,10 +248,10 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
   }
  
   const galleryImages = [
-    "/images/couple-hero.jpg",
-    "/images/event-engagement.jpg",
-    "/images/event-haldi.jpg",
-    "/images/event-wedding.jpg",
+    "/images/galery1.jpg",
+    "/images/galery2.jpg",
+    "/images/galery3.jpg",
+    "/images/galery4.jpg",
   ];
  
   return (
