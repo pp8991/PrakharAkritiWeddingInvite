@@ -1,17 +1,17 @@
 "use client";
- 
+
 import { useEffect, useRef, useState, useCallback } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Volume2, VolumeX, MapPin, Calendar, Clock, ChevronDown, Copy, Check, Send } from "lucide-react";
 import { wedding, variants, type EventKey } from "@/data/wedding";
- 
+
 type Variant = keyof typeof variants;
- 
+
 /* ═══════════════════════════════════════════
    DECORATIVE SUB-COMPONENTS
    ═══════════════════════════════════════════ */
- 
+
 function GoldDashes({ count = 7 }: { count?: number }) {
   return (
     <div className="gold-dashes">
@@ -21,7 +21,7 @@ function GoldDashes({ count = 7 }: { count?: number }) {
     </div>
   );
 }
- 
+
 function FloralDivider() {
   return (
     <div className="floral-divider">
@@ -47,7 +47,7 @@ function FloralDivider() {
     </div>
   );
 }
- 
+
 function PaisleyPendant({ flip = false }: { flip?: boolean }) {
   return (
     <svg className={`paisley-pendant ${flip ? "flip" : ""}`} viewBox="0 0 50 100" fill="none">
@@ -66,9 +66,9 @@ function PaisleyPendant({ flip = false }: { flip?: boolean }) {
     </svg>
   );
 }
- 
+
 /* Cover scroll & ornaments (kept from previous) */
- 
+
 function WeddingScroll() {
   return (
     <svg className="wedding-scroll-svg" viewBox="0 0 300 140" fill="none">
@@ -120,7 +120,7 @@ function WeddingScroll() {
     </svg>
   );
 }
- 
+
 function CornerOrnament({ className = "" }: { className?: string }) {
   return (
     <svg className={`corner-ornament ${className}`} viewBox="0 0 200 280" fill="none">
@@ -138,7 +138,7 @@ function CornerOrnament({ className = "" }: { className?: string }) {
     </svg>
   );
 }
- 
+
 function BottomOrnament() {
   return (
     <svg className="bottom-ornament" viewBox="0 0 260 55" fill="none">
@@ -154,14 +154,14 @@ function BottomOrnament() {
     </svg>
   );
 }
- 
+
 /* ─── Countdown ─── */
- 
+
 const circleColors = ["#5a7d6a", "#5a8da0", "#c07a7a", "#b28b4c"];
- 
+
 function Countdown({ targetDate }: { targetDate: string }) {
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, mins: 0, secs: 0 });
- 
+
   useEffect(() => {
     const target = new Date(targetDate).getTime();
     const update = () => {
@@ -178,10 +178,10 @@ function Countdown({ targetDate }: { targetDate: string }) {
     const interval = setInterval(update, 1000);
     return () => clearInterval(interval);
   }, [targetDate]);
- 
+
   const entries = Object.entries(timeLeft);
   const labels: Record<string, string> = { days: "DAYS", hours: "HOURS", mins: "MINS", secs: "SECS" };
- 
+
   return (
     <div className="countdown-row">
       {entries.map(([key, value], i) => (
@@ -193,9 +193,9 @@ function Countdown({ targetDate }: { targetDate: string }) {
     </div>
   );
 }
- 
+
 /* ─── Copy hashtag ─── */
- 
+
 function CopyHashtag({ hashtag }: { hashtag: string }) {
   const [copied, setCopied] = useState(false);
   const copy = async () => {
@@ -211,9 +211,9 @@ function CopyHashtag({ hashtag }: { hashtag: string }) {
     </button>
   );
 }
- 
+
 /* ─── Scroll reveal ─── */
- 
+
 function Reveal({ children, className = "", delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
   return (
     <motion.div className={className} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }}
@@ -222,42 +222,42 @@ function Reveal({ children, className = "", delay = 0 }: { children: React.React
     </motion.div>
   );
 }
- 
+
 /* ═══════════════════════════════════════════
    MAIN PAGE
    ═══════════════════════════════════════════ */
- 
+
 export default function WeddingPage({ variant }: { variant: Variant }) {
   const config = variants[variant];
   const selectedEvents = config.events.map((key) => wedding.events[key]);
   const [opened, setOpened] = useState(false);
   const [musicOn, setMusicOn] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
- 
+
   const openInvitation = useCallback(() => {
     setOpened(true);
     if (audioRef.current) {
       audioRef.current.play().then(() => setMusicOn(true)).catch(() => {});
     }
   }, []);
- 
+
   async function toggleMusic() {
     if (!audioRef.current) return;
     if (musicOn) { audioRef.current.pause(); setMusicOn(false); }
     else { try { await audioRef.current.play(); setMusicOn(true); } catch { setMusicOn(false); } }
   }
- 
+
   const galleryImages = [
-    "/images/galery1.jpg",
-    "/images/galery2.jpg",
-    "/images/galery3.jpg",
-    "/images/galery4.jpg",
+    "/images/gallery-1.jpg",
+    "/images/gallery-2.jpg",
+    "/images/gallery-3.jpg",
+    "/images/gallery-4.jpg",
   ];
- 
+
   return (
     <main>
       <audio ref={audioRef} src="/audio/wedding-song.mp3" loop preload="none" />
- 
+
       {/* Music button */}
       {opened && (
         <motion.button className="music-btn" onClick={toggleMusic}
@@ -266,7 +266,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
           {musicOn ? <Volume2 size={18} /> : <VolumeX size={18} />}
         </motion.button>
       )}
- 
+
       {/* ═══ COVER ═══ */}
       <AnimatePresence>
         {!opened && (
@@ -286,17 +286,17 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
           </motion.div>
         )}
       </AnimatePresence>
- 
+
       {/* ═══ SITE CONTENT ═══ */}
       {opened && (
         <motion.div className="site" initial={{ opacity: 0 }} animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.35 }}>
- 
+
           {/* ── HERO ── */}
           <header className="hero">
             <Reveal>
               <div className="hero-text">
-                <div className="ganesh">{"❧"}</div>
+                <div className="ganesh">{"ॐ"}</div>
                 <p className="label-text">|| {"श्री गणेशाय नमः"} ||</p>
                 <p className="label-green">TOGETHER WITH THEIR FAMILIES</p>
                 <h1 className="hero-names">Akriti <span className="amp">&amp;</span> Prakhar</h1>
@@ -308,7 +308,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 onError={(e) => { (e.currentTarget as HTMLImageElement).style.opacity = "0"; }} />
             </div>
           </header>
- 
+
           {/* ── SAVE THE DATE ── */}
           <section className="save-section">
             <Reveal>
@@ -329,7 +329,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               <Countdown targetDate={wedding.weddingDate} />
             </Reveal>
           </section>
- 
+
           {/* ── OUR STORY ── */}
           <section className="story-section">
             <Reveal>
@@ -345,7 +345,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               </blockquote>
             </Reveal>
           </section>
- 
+
           {/* ── THE CELEBRATIONS ── */}
           <section className="celebrations-section">
             <Reveal>
@@ -353,7 +353,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               <h2 className="heading-i">The Celebrations</h2>
               <GoldDashes />
             </Reveal>
- 
+
             {selectedEvents.map((event, index) => (
               <div key={event.key}>
                 <Reveal className="event-item">
@@ -363,13 +363,13 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                     <span className="num-line" />
                   </div>
                   <h3 className="event-title">{event.title}</h3>
- 
+
                   <div className="event-img-wrap">
                     <Image src={event.image} alt={event.title} fill className="event-img"
                       sizes="100vw"
                       onError={(e) => { (e.currentTarget as HTMLImageElement).style.opacity = "0"; }} />
                   </div>
- 
+
                   <div className="event-info">
                     <p><Calendar size={15} className="icon-green" /> {event.date} &middot; <Clock size={15} className="icon-green" /> {event.time}</p>
                     <p><MapPin size={15} className="icon-green" /> {event.venue}, {event.location}</p>
@@ -380,12 +380,12 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                   </div>
                   <p className="event-desc">{event.note}</p>
                 </Reveal>
- 
+
                 {index < selectedEvents.length - 1 && <FloralDivider />}
               </div>
             ))}
           </section>
- 
+
           {/* ── GALLERY ── */}
           <section className="gallery-section">
             <Reveal>
@@ -407,7 +407,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               ))}
             </div>
           </section>
- 
+
           {/* ── VENUE ── */}
           <section className="venue-section">
             <Reveal>
@@ -422,7 +422,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               </a>
             </Reveal>
           </section>
- 
+
           {/* ── HASHTAG ── */}
           <section className="hashtag-section">
             <Reveal>
@@ -432,7 +432,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               <CopyHashtag hashtag={wedding.hashtag} />
             </Reveal>
           </section>
- 
+
           {/* ── CLOSING ── */}
           <footer className="closing">
             <Reveal>
@@ -445,7 +445,8 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             <nav className="variant-links">
               <a href="/main-event">Main Event</a>
               <a href="/complete-event">Complete Celebration</a>
-              <a href="/reception">Wedding &amp; Reception</a>
+              <a href="/wedding-reception">Wedding &amp; Reception</a>
+              <a href="/reception">Reception</a>
             </nav>
           </footer>
         </motion.div>
