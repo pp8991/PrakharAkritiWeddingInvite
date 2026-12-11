@@ -1,5 +1,11 @@
- @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&family=Noto+Serif+Devanagari:wght@400;500&display=swap');
- 
+/* ═══════════════════════════════════════════
+   PRAKRITI WEDDING — Wishlys-style layout
+   Mobile-first, italic serif headings,
+   full-bleed photos, flowing events
+   ═══════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&family=Noto+Serif+Devanagari:wght@400;500&display=swap');
+
 /* ─── Variables ─── */
 :root {
   --cream: #f7f1e7;
@@ -15,7 +21,7 @@
   --navy: #3d4a6b;
   --border-gold: #c8a76c;
 }
- 
+
 /* ─── Reset ─── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -30,7 +36,7 @@ body {
 }
 button, a { -webkit-tap-highlight-color: transparent; }
 img { max-width: 100%; display: block; }
- 
+
 /* ─── Shared text styles ─── */
 .label-green {
   font-family: 'DM Sans', sans-serif;
@@ -41,7 +47,7 @@ img { max-width: 100%; display: block; }
   text-transform: uppercase;
   margin-bottom: 10px;
 }
- 
+
 .label-text {
   font-family: 'Noto Serif Devanagari', serif;
   color: var(--gold);
@@ -49,7 +55,7 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.14em;
   margin-bottom: 10px;
 }
- 
+
 .heading-i {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -59,7 +65,7 @@ img { max-width: 100%; display: block; }
   margin: 0;
   line-height: 1.15;
 }
- 
+
 .body-text {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -69,9 +75,9 @@ img { max-width: 100%; display: block; }
   max-width: 500px;
   margin: 18px auto;
 }
- 
+
 .icon-green { color: var(--sage); }
- 
+
 /* ─── Gold dashes ─── */
 .gold-dashes {
   display: flex;
@@ -85,7 +91,7 @@ img { max-width: 100%; display: block; }
   background: var(--border-gold);
   opacity: 0.7;
 }
- 
+
 /* ─── Wine pill button ─── */
 .wine-btn {
   display: inline-flex;
@@ -109,7 +115,7 @@ img { max-width: 100%; display: block; }
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .wine-btn:active { transform: scale(0.96); }
- 
+
 /* ─── Floral divider ─── */
 .floral-divider {
   display: flex;
@@ -133,7 +139,7 @@ img { max-width: 100%; display: block; }
   height: 28px;
   flex-shrink: 0;
 }
- 
+
 /* ═══════════════════════════════════════════
    MUSIC BUTTON
    ═══════════════════════════════════════════ */
@@ -156,7 +162,7 @@ img { max-width: 100%; display: block; }
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }
- 
+
 /* ═══════════════════════════════════════════
    COVER (cream bg with scroll)
    ═══════════════════════════════════════════ */
@@ -201,11 +207,11 @@ img { max-width: 100%; display: block; }
   animation: pulse-tap 2.2s ease-in-out infinite;
 }
 .bottom-ornament { width: min(220px, 56vw); height: auto; margin-top: 20px; }
- 
+
 @keyframes pulse-tap {
   0%, 100% { opacity: 0.55; } 50% { opacity: 1; }
 }
- 
+
 /* ═══════════════════════════════════════════
    HERO
    ═══════════════════════════════════════════ */
@@ -217,19 +223,18 @@ img { max-width: 100%; display: block; }
     var(--paper);
   overflow: hidden;
 }
- 
+
 .hero-text { padding: 0 24px 24px; }
- 
+
 .ganesh {
-  font-family: serif;
+  font-family: 'Noto Serif Devanagari', serif;
   font-size: 36px;
   color: var(--gold);
   opacity: 0.6;
   margin-bottom: 8px;
-  transform: rotate(90deg);
   display: inline-block;
 }
- 
+
 .hero-names {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -239,23 +244,24 @@ img { max-width: 100%; display: block; }
   color: var(--wine);
   margin: 8px 0 0;
 }
- 
+
 .amp {
   color: var(--gold);
   margin: 0 4px;
 }
- 
+
 .hero-photo-wrap {
   position: relative;
   width: 100%;
-  height: clamp(400px, 70vh, 600px);
+  aspect-ratio: 3 / 4;
+  max-height: 85vh;
 }
- 
+
 .hero-photo-img {
   object-fit: cover;
   object-position: top center;
 }
- 
+
 /* ═══════════════════════════════════════════
    SAVE THE DATE
    ═══════════════════════════════════════════ */
@@ -266,7 +272,7 @@ img { max-width: 100%; display: block; }
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
 }
- 
+
 .date-display {
   display: flex;
   align-items: flex-start;
@@ -274,7 +280,7 @@ img { max-width: 100%; display: block; }
   gap: 16px;
   margin: 24px 0;
 }
- 
+
 .paisley-pendant {
   width: 40px;
   height: 80px;
@@ -282,14 +288,14 @@ img { max-width: 100%; display: block; }
   margin-top: 10px;
 }
 .paisley-pendant.flip { transform: scaleX(-1); }
- 
+
 .date-stack {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 2px;
 }
- 
+
 .day-name {
   font-family: 'DM Sans', sans-serif;
   font-size: 11px;
@@ -297,7 +303,7 @@ img { max-width: 100%; display: block; }
   color: var(--sage);
   font-weight: 500;
 }
- 
+
 .day-num {
   font-family: 'Cormorant Garamond', serif;
   font-size: clamp(72px, 18vw, 120px);
@@ -305,7 +311,7 @@ img { max-width: 100%; display: block; }
   color: var(--wine);
   line-height: 1;
 }
- 
+
 .month-name {
   font-family: 'DM Sans', sans-serif;
   font-size: 13px;
@@ -313,14 +319,14 @@ img { max-width: 100%; display: block; }
   color: var(--ink);
   font-weight: 400;
 }
- 
+
 .year-text {
   font-family: 'DM Sans', sans-serif;
   font-size: 11px;
   letter-spacing: 0.3em;
   color: var(--muted);
 }
- 
+
 /* Countdown circles */
 .countdown-row {
   display: flex;
@@ -328,7 +334,7 @@ img { max-width: 100%; display: block; }
   gap: 14px;
   margin: 20px 0;
 }
- 
+
 .countdown-circle {
   width: 68px;
   height: 68px;
@@ -340,7 +346,7 @@ img { max-width: 100%; display: block; }
   align-items: center;
   justify-content: center;
 }
- 
+
 .countdown-circle::after {
   content: "";
   position: absolute;
@@ -348,7 +354,7 @@ img { max-width: 100%; display: block; }
   border-radius: 50%;
   border: 1.5px dashed var(--circle-color, var(--sage));
 }
- 
+
 .cd-num {
   font-family: 'Cormorant Garamond', serif;
   font-size: 24px;
@@ -358,7 +364,7 @@ img { max-width: 100%; display: block; }
   position: relative;
   z-index: 1;
 }
- 
+
 .cd-label {
   font-family: 'DM Sans', sans-serif;
   font-size: 7px;
@@ -368,7 +374,7 @@ img { max-width: 100%; display: block; }
   z-index: 1;
   margin-top: 2px;
 }
- 
+
 /* ═══════════════════════════════════════════
    OUR STORY
    ═══════════════════════════════════════════ */
@@ -379,7 +385,7 @@ img { max-width: 100%; display: block; }
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
 }
- 
+
 .story-text {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -389,7 +395,7 @@ img { max-width: 100%; display: block; }
   max-width: 500px;
   margin: 20px auto;
 }
- 
+
 .story-quote {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -399,7 +405,7 @@ img { max-width: 100%; display: block; }
   margin: 32px auto 0;
   line-height: 1.45;
 }
- 
+
 /* ═══════════════════════════════════════════
    THE CELEBRATIONS
    ═══════════════════════════════════════════ */
@@ -410,15 +416,15 @@ img { max-width: 100%; display: block; }
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
 }
- 
+
 .celebrations-section > .label-green,
 .celebrations-section > .heading-i,
 .celebrations-section > .gold-dashes {
   padding: 0 24px;
 }
- 
+
 .event-item { text-align: center; }
- 
+
 /* Event number row: — 01 — */
 .event-num-row {
   display: flex;
@@ -427,13 +433,13 @@ img { max-width: 100%; display: block; }
   gap: 12px;
   margin-bottom: 8px;
 }
- 
+
 .num-line {
   width: 28px;
   height: 1px;
   background: var(--border-gold);
 }
- 
+
 .num-text {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -441,7 +447,7 @@ img { max-width: 100%; display: block; }
   color: var(--navy);
   letter-spacing: 0.15em;
 }
- 
+
 .event-title {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -451,19 +457,20 @@ img { max-width: 100%; display: block; }
   margin: 0 0 16px;
   padding: 0 24px;
 }
- 
+
 /* Full-bleed event photo */
 .event-img-wrap {
   position: relative;
   width: 100%;
-  height: clamp(320px, 60vh, 500px);
+  aspect-ratio: 3 / 4;
+  max-height: 80vh;
 }
- 
+
 .event-img {
   object-fit: cover;
   object-position: center;
 }
- 
+
 /* Event info */
 .event-info {
   text-align: left;
@@ -474,7 +481,7 @@ img { max-width: 100%; display: block; }
   max-width: 500px;
   margin: 0 auto;
 }
- 
+
 .event-info p {
   display: flex;
   align-items: center;
@@ -483,9 +490,9 @@ img { max-width: 100%; display: block; }
   font-size: 14px;
   color: var(--ink);
 }
- 
+
 .event-info svg { flex-shrink: 0; }
- 
+
 .directions-link {
   display: inline-flex;
   align-items: center;
@@ -497,13 +504,13 @@ img { max-width: 100%; display: block; }
   font-size: 14px;
   font-weight: 400;
 }
- 
+
 .dress-row {
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;
   color: var(--ink);
 }
- 
+
 .event-desc {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -515,7 +522,7 @@ img { max-width: 100%; display: block; }
   margin: 0 auto;
   text-align: left;
 }
- 
+
 /* ═══════════════════════════════════════════
    GALLERY — scattered polaroids
    ═══════════════════════════════════════════ */
@@ -526,7 +533,7 @@ img { max-width: 100%; display: block; }
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
 }
- 
+
 .gallery-scattered {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -535,7 +542,7 @@ img { max-width: 100%; display: block; }
   margin: 28px auto 0;
   padding: 0 10px;
 }
- 
+
 .gallery-polaroid {
   background: #faf6ec;
   padding: 5px 5px 20px;
@@ -543,21 +550,21 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 4px 14px rgba(80, 60, 30, 0.08);
   overflow: hidden;
 }
- 
+
 .polaroid-inner {
   position: relative;
   width: 100%;
-  height: 180px;
+  aspect-ratio: 3 / 4;
 }
- 
+
 .polaroid-img { object-fit: cover; }
- 
+
 /* Scattered rotations */
 .gp-0 { transform: rotate(-3deg); }
 .gp-1 { transform: rotate(2.5deg); margin-top: 18px; }
 .gp-2 { transform: rotate(-2deg); margin-top: -8px; }
 .gp-3 { transform: rotate(3.5deg); margin-top: 10px; }
- 
+
 /* ═══════════════════════════════════════════
    VENUE
    ═══════════════════════════════════════════ */
@@ -568,9 +575,9 @@ img { max-width: 100%; display: block; }
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
 }
- 
+
 .venue-pin { margin: 14px auto 8px; display: block; }
- 
+
 .venue-name {
   font-family: 'Cormorant Garamond', serif;
   font-size: 22px;
@@ -580,7 +587,7 @@ img { max-width: 100%; display: block; }
   max-width: 400px;
   margin: 0 auto;
 }
- 
+
 /* ═══════════════════════════════════════════
    HASHTAG
    ═══════════════════════════════════════════ */
@@ -591,7 +598,7 @@ img { max-width: 100%; display: block; }
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
 }
- 
+
 .hashtag-big {
   font-family: 'Cormorant Garamond', serif;
   font-size: clamp(40px, 10vw, 60px) !important;
@@ -599,7 +606,7 @@ img { max-width: 100%; display: block; }
   color: var(--ink) !important;
   letter-spacing: 0.02em;
 }
- 
+
 /* ═══════════════════════════════════════════
    CLOSING
    ═══════════════════════════════════════════ */
@@ -611,7 +618,7 @@ img { max-width: 100%; display: block; }
     linear-gradient(180deg, var(--paper), #ede3d2);
   border-top: 1px solid rgba(200, 167, 108, 0.3);
 }
- 
+
 .closing-cta {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -619,7 +626,7 @@ img { max-width: 100%; display: block; }
   color: var(--muted);
   margin-bottom: 4px;
 }
- 
+
 .closing-with {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
@@ -627,12 +634,12 @@ img { max-width: 100%; display: block; }
   color: var(--muted);
   margin: 16px 0 2px;
 }
- 
+
 .closing .heading-i {
   font-size: clamp(32px, 8vw, 48px);
   margin: 4px 0 12px;
 }
- 
+
 .variant-links {
   display: flex;
   justify-content: center;
@@ -640,7 +647,7 @@ img { max-width: 100%; display: block; }
   flex-wrap: wrap;
   margin-top: 24px;
 }
- 
+
 .variant-links a {
   color: var(--gold-dark);
   text-decoration: none;
@@ -650,7 +657,7 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.04em;
   border-radius: 20px;
 }
- 
+
 /* ═══════════════════════════════════════════
    RESPONSIVE — SMALL MOBILE (< 380px)
    ═══════════════════════════════════════════ */
@@ -662,39 +669,37 @@ img { max-width: 100%; display: block; }
   .countdown-row { gap: 8px; }
   .countdown-circle { width: 58px; height: 58px; }
   .cd-num { font-size: 20px; }
-  .event-img-wrap { height: clamp(260px, 50vh, 400px); }
-  .polaroid-inner { height: 140px; }
+  .event-img-wrap { max-height: 75vh; }
+  .polaroid-inner { aspect-ratio: 3 / 4; }
   .paisley-pendant { width: 32px; height: 65px; }
 }
- 
+
 /* ═══════════════════════════════════════════
    RESPONSIVE — TABLET (768px+)
    ═══════════════════════════════════════════ */
 @media (min-width: 768px) {
-  .hero-photo-wrap { height: 550px; }
- 
+  .hero-photo-wrap { max-width: 600px; margin: 0 auto; }
+
   .countdown-row { gap: 20px; }
   .countdown-circle { width: 80px; height: 80px; }
   .cd-num { font-size: 28px; }
- 
-  .event-img-wrap { height: 450px; }
+
+  .event-img-wrap { max-width: 600px; margin: 0 auto; }
   .event-info { max-width: 600px; }
   .event-desc { max-width: 600px; }
- 
+
   .gallery-scattered { max-width: 520px; gap: 20px 14px; }
-  .polaroid-inner { height: 220px; }
- 
+
   .corner-ornament-tl, .corner-ornament-tr { width: 160px; height: 270px; }
 }
- 
+
 /* ═══════════════════════════════════════════
    RESPONSIVE — DESKTOP (1024px+)
    ═══════════════════════════════════════════ */
 @media (min-width: 1024px) {
-  .hero-photo-wrap { height: 650px; }
-  .event-img-wrap { height: 550px; }
+  .hero-photo-wrap { max-width: 700px; }
+  .event-img-wrap { max-width: 700px; }
   .gallery-scattered { max-width: 600px; }
-  .polaroid-inner { height: 260px; }
   .corner-ornament-tl, .corner-ornament-tr { width: 190px; height: 300px; }
   .venue-name { font-size: 26px; }
 }
