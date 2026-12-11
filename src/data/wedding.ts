@@ -28,7 +28,7 @@ export const wedding = {
       key: "roka" as EventKey,
       title: "Roka & Baraksha",
       date: "21 February 2027",
-      time: "1:00 PM Onwards",
+      time: "11:00 AM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
       dressCode: "Traditional Festive Wear",
