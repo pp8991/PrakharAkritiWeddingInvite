@@ -248,10 +248,10 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
   }
 
   const galleryImages = [
-    "/images/galery1.jpg",
-    "/images/galery2.jpg",
-    "/images/galery3.jpg",
-    "/images/galery4.jpg",
+    "/images/gallery-1.jpg",
+    "/images/gallery-2.jpg",
+    "/images/gallery-3.jpg",
+    "/images/gallery-4.jpg",
   ];
 
   return (
@@ -438,16 +438,10 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             <Reveal>
               <p className="closing-cta">Come be part of our day</p>
               <p className="closing-with">with love,</p>
-              <h2 className="heading-i">Akriti &amp; Prakhar</h2>
+              <h2 className="heading-i">Akriti <span className="amp">&amp;</span> Prakhar</h2>
               <p className="body-text">We can&apos;t wait to celebrate with you</p>
               <GoldDashes />
             </Reveal>
-            <nav className="variant-links">
-              <a href="/main-event">Main Event</a>
-              <a href="/complete-event">Complete Celebration</a>
-              <a href="/wedding-reception">Wedding &amp; Reception</a>
-              <a href="/reception">Reception</a>
-            </nav>
           </footer>
         </motion.div>
       )}
