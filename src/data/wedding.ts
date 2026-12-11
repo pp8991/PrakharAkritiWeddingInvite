@@ -43,7 +43,7 @@ export const wedding = {
       time: "4:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Vibrant Greens & Floral Hues",
+      dressCode: "Shades of Green",
       note: "Let the colours of mehndi paint our hearts with love and joy as we begin this beautiful celebration.",
       image: "/images/event-mehndi.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
