@@ -110,9 +110,14 @@ export const variants = {
     subtitle: "Every celebration, every cherished moment",
     events: ["roka", "mehndi", "engagement", "haldi", "wedding"] as EventKey[]
   },
-  reception: {
+  "wedding-reception": {
     label: "Wedding & Reception",
     subtitle: "The wedding ceremony and reception",
     events: ["mehndi", "engagement", "haldi", "wedding", "reception"] as EventKey[]
+  },
+  reception: {
+    label: "Reception",
+    subtitle: "An evening of blessings and celebration",
+    events: ["reception"] as EventKey[]
   }
 };
