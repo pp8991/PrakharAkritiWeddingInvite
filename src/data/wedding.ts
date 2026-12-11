@@ -55,7 +55,7 @@ export const wedding = {
       time: "8:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Formal Suits & Cocktail Gowns",
+      dressCode: "Formal Suits/Shimmer/Shiny",
       note: "An evening of celebration as two hearts and families come together with rings and blessings.",
       image: "/images/event-engagement.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
