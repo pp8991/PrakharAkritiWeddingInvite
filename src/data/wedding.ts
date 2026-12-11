@@ -1,5 +1,5 @@
-export type EventKey = "mehndi" | "engagement" | "haldi" | "wedding" | "reception";
- 
+export type EventKey = "roka" | "mehndi" | "engagement" | "haldi" | "wedding" | "reception";
+
 export interface WeddingEvent {
   key: EventKey;
   title: string;
@@ -12,7 +12,7 @@ export interface WeddingEvent {
   image: string;
   mapUrl: string;
 }
- 
+
 export const wedding = {
   groom: "Prakhar",
   bride: "Akriti",
@@ -24,6 +24,18 @@ export const wedding = {
   hashtag: "#PrAkriti",
   weddingDate: "2027-02-22T18:30:00",
   events: {
+    roka: {
+      key: "roka" as EventKey,
+      title: "Roka & Baraksha",
+      date: "21 February 2027",
+      time: "1:00 PM Onwards",
+      venue: "Riddhi Siddhi Resorts",
+      location: "Prayagraj",
+      dressCode: "Traditional Festive Wear",
+      note: "The auspicious beginning of our journey together, sealed with blessings and love from both families.",
+      image: "/images/event-roka.jpg",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
+    },
     mehndi: {
       key: "mehndi" as EventKey,
       title: "Mehndi Ceremony",
@@ -86,7 +98,7 @@ export const wedding = {
     }
   } as Record<EventKey, WeddingEvent>
 };
- 
+
 export const variants = {
   main: {
     label: "Main Event",
@@ -96,11 +108,11 @@ export const variants = {
   complete: {
     label: "Complete Celebration",
     subtitle: "Every celebration, every cherished moment",
-    events: ["mehndi", "engagement", "haldi", "wedding", "reception"] as EventKey[]
+    events: ["roka", "mehndi", "engagement", "haldi", "wedding"] as EventKey[]
   },
   reception: {
     label: "Wedding & Reception",
     subtitle: "The wedding ceremony and reception",
-    events: ["wedding", "reception"] as EventKey[]
+    events: ["mehndi", "engagement", "haldi", "wedding", "reception"] as EventKey[]
   }
 };
