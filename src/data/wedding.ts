@@ -26,7 +26,7 @@ export const wedding = {
   events: {
     godhbharai: {
       key: "godhbharai" as EventKey,
-      title: "GodhBharai",
+      title: "GodhBharai/Roka",
       date: "21 February 2027",
       time: "11:00 AM Onwards",
       venue: "Riddhi Siddhi Resorts",
@@ -38,7 +38,7 @@ export const wedding = {
     },
     roka: {
       key: "roka" as EventKey,
-      title: "Baraksha / Tilak",
+      title: "Baraksha & Tilak",
       date: "21 February 2027",
       time: "2:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
@@ -50,24 +50,24 @@ export const wedding = {
     },
     mehndi: {
       key: "mehndi" as EventKey,
-      title: "Mehndi Ceremony",
+      title: "Mehendi Ceremony",
       date: "21 February 2027",
       time: "4:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Vibrant Greens & Floral Hues",
-      note: "Let the colours of mehndi paint our hearts with love and joy as we begin this beautiful celebration.",
+      dressCode: "Shades of Green",
+      note: "Let the colours of mehendi paint our hearts with love and joy as we begin this beautiful celebration.",
       image: "/images/event-mehndi.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
     },
     engagement: {
       key: "engagement" as EventKey,
-      title: "Engagement",
+      title: "Engagement & Sangeet",
       date: "21 February 2027",
       time: "8:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Formal Suits & Cocktail Gowns",
+      dressCode: "Formal Suits & Cocktail Gowns \u{1F57A}\u{1F483}",
       note: "An evening of celebration as two hearts and families come together with rings and blessings.",
       image: "/images/event-engagement.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
@@ -79,7 +79,7 @@ export const wedding = {
       time: "10:00 AM Onwards",
       venue: "Swimming Pool Area, Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "South Indian Attire",
+      dressCode: "South Indian Attire (Shades of Yellow, white, golden, beige, orange)",
       note: "A South Indian twist on our North Indian celebrations! Get ready for haldi hues and marigold magic \u{1F33C}\u{1F49B}",
       image: "/images/event-haldi.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
