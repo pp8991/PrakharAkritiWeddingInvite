@@ -231,15 +231,19 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
   const config = variants[variant];
   const selectedEvents = config.events.map((key) => wedding.events[key]);
   const [opened, setOpened] = useState(false);
+  const [splitting, setSplitting] = useState(false);
   const [musicOn, setMusicOn] = useState(false);
   const audioRef = useRef<HTMLAudioElement>(null);
 
   const openInvitation = useCallback(() => {
-    setOpened(true);
+    if (splitting) return;
+    setSplitting(true);
     if (audioRef.current) {
       audioRef.current.play().then(() => setMusicOn(true)).catch(() => {});
     }
-  }, []);
+    // Let the split animation play, then remove cover
+    setTimeout(() => setOpened(true), 1200);
+  }, [splitting]);
 
   async function toggleMusic() {
     if (!audioRef.current) return;
@@ -270,18 +274,52 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
       {/* ═══ COVER ═══ */}
       <AnimatePresence>
         {!opened && (
-          <motion.div className="cover" key="cover" exit={{ opacity: 0, y: -80 }}
-            transition={{ duration: 0.75, ease: "easeInOut" }} onClick={openInvitation}>
+          <motion.div className="cover" key="cover"
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.6, delay: 0.8, ease: "easeInOut" }}
+            onClick={openInvitation}>
             <div className="cover-texture" />
-            <CornerOrnament className="corner-ornament-tl" />
-            <CornerOrnament className="corner-ornament-tr" />
-            <div className="cover-content">
-              <p className="cover-label">YOU ARE CORDIALLY INVITED</p>
-              <h1 className="cover-names">Akriti <span className="cover-amp">&amp;</span> Prakhar</h1>
-              <GoldDashes />
-              <WeddingScroll />
-              <p className="cover-tap"><em>Tap to Open</em></p>
-              <BottomOrnament />
+            <div className={`cover-content ${splitting ? "cover-opening" : ""}`}>
+              <motion.p className="cover-eyebrow-hindi"
+                initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                transition={{ delay: 0.3, duration: 0.6 }}>
+                {"|| श्री गणेशाय नमः ||"}
+              </motion.p>
+
+              <div className={`cover-logo-split ${splitting ? "logo-split-open" : ""}`}>
+                {/* Left half */}
+                <div className="logo-half logo-half-left">
+                  <Image src="/images/logo.png" alt="" width={260} height={260}
+                    className="cover-logo-img" priority />
+                </div>
+                {/* Right half */}
+                <div className="logo-half logo-half-right">
+                  <Image src="/images/logo.png" alt="" width={260} height={260}
+                    className="cover-logo-img" priority />
+                </div>
+                {/* Shimmer overlay */}
+                <div className="cover-logo-shimmer" />
+                {/* Glow ring */}
+                <div className="cover-logo-ring" />
+              </div>
+
+              <motion.div
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                transition={{ delay: 1.2, duration: 0.6 }}>
+                <p className="cover-label">YOU ARE CORDIALLY INVITED</p>
+                <GoldDashes />
+              </motion.div>
+
+              <motion.p className="cover-tap"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ delay: 1.8 }}>
+                <em>Tap to Open</em>
+              </motion.p>
             </div>
           </motion.div>
         )}
