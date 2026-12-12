@@ -660,55 +660,71 @@ img { max-width: 100%; display: block; }
 }
 
 /* ═══════════════════════════════════════════
-   HASHTAG
-   ═══════════════════════════════════════════ */
-.hashtag-section {
-  text-align: center;
-  padding: 70px 24px;
-  background:
-    repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
-    var(--paper);
-}
-
-.hashtag-big {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(40px, 10vw, 60px) !important;
-  font-weight: 500;
-  color: var(--ink) !important;
-  letter-spacing: 0.02em;
-}
-
-/* ═══════════════════════════════════════════
-   CLOSING
+   CLOSING — Saptapadi blessing
    ═══════════════════════════════════════════ */
 .closing {
   text-align: center;
-  padding: 70px 24px 36px;
+  padding: 80px 24px 50px;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     linear-gradient(180deg, var(--paper), #ede3d2);
   border-top: 1px solid rgba(200, 167, 108, 0.3);
 }
 
-.closing-cta {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: 24px;
-  color: var(--muted);
-  margin-bottom: 4px;
+.closing-mandala {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
 }
 
-.closing-with {
-  font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
+.mandala-img {
+  width: clamp(90px, 24vw, 130px);
+  height: auto;
+  opacity: 0.75;
+  display: block;
+  margin: 0 auto;
+}
+
+.mantra-text {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: clamp(22px, 5vw, 30px);
+  color: var(--wine);
+  font-weight: 500;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.closing-promise {
+  margin-top: 8px;
+  letter-spacing: 0.3em;
+}
+
+.blessing-hindi {
+  font-family: 'Noto Serif Devanagari', serif;
   font-size: 17px;
   color: var(--muted);
-  margin: 16px 0 2px;
+  line-height: 1.7;
+  max-width: 440px;
+  margin: 20px auto;
 }
 
-.closing .heading-i {
-  font-size: clamp(32px, 8vw, 48px);
-  margin: 4px 0 12px;
+.closing-names {
+  font-size: clamp(34px, 9vw, 52px);
+  margin: 28px 0 10px;
+}
+
+.closing-gratitude {
+  margin-top: 8px;
+  letter-spacing: 0.3em;
+}
+
+.blessing-footer {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 440px;
+  margin: 20px auto 0;
 }
 
 .variant-links {
