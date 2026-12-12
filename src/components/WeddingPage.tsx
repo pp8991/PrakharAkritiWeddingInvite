@@ -467,24 +467,25 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             </Reveal>
           </section>
 
-          {/* ── HASHTAG ── */}
-          <section className="hashtag-section">
-            <Reveal>
-              <p className="label-green">SHARE THE MOMENTS</p>
-              <h2 className="hashtag-big">{wedding.hashtag}</h2>
-              <p className="body-text">Tag your photos and stories so we can relive every moment.</p>
-              <CopyHashtag hashtag={wedding.hashtag} />
-            </Reveal>
-          </section>
-
-          {/* ── CLOSING ── */}
+          {/* ── CLOSING — Saptapadi blessing ── */}
           <footer className="closing">
             <Reveal>
-              <p className="closing-cta">Come be part of our day</p>
-              <p className="closing-with">with love,</p>
-              <h2 className="heading-i">Akriti <span className="amp">&amp;</span> Prakhar</h2>
-              <p className="body-text">We can&apos;t wait to celebrate with you</p>
+              <div className="closing-mandala">
+                <Image src="/images/mandala.png" alt="Mandala" width={120} height={120} className="mandala-img" />
+              </div>
+              <p className="mantra-text">{"सखा सप्तपदा भव।"}</p>
+              <p className="label-green closing-promise">A PROMISE OF TOGETHERNESS</p>
               <GoldDashes />
+              <p className="blessing-hindi">
+                {"दो परिवारों का मिलन, दो दिलों का संगम,"}<br />
+                {"आपके आशीर्वाद से सजेगा हमारा हर आने वाला कल।"}
+              </p>
+              <h2 className="heading-i closing-names">Akriti <span className="amp">&amp;</span> Prakhar</h2>
+              <p className="label-green closing-gratitude">WITH LOVE AND GRATITUDE</p>
+              <GoldDashes />
+              <p className="blessing-footer">
+                {"आपकी उपस्थिति और आशीर्वाद हमारे इस नए सफ़र को और भी ख़ास बनाएँगे।"}
+              </p>
             </Reveal>
           </footer>
         </motion.div>
