@@ -40,27 +40,27 @@ img { max-width: 100%; display: block; }
 /* ─── Shared text styles ─── */
 .label-green {
   font-family: 'DM Sans', sans-serif;
-  font-weight: 400;
-  font-size: 10px;
-  letter-spacing: 0.28em;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.32em;
   color: var(--sage);
   text-transform: uppercase;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .label-text {
   font-family: 'Noto Serif Devanagari', serif;
   color: var(--gold);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.14em;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .heading-i {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
-  font-weight: 500;
-  font-size: clamp(36px, 9vw, 56px);
+  font-weight: 600;
+  font-size: clamp(38px, 10vw, 60px);
   color: var(--wine);
   margin: 0;
   line-height: 1.15;
@@ -69,11 +69,11 @@ img { max-width: 100%; display: block; }
 .body-text {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
-  font-size: 18px;
-  line-height: 1.6;
+  font-size: 19px;
+  line-height: 1.65;
   color: var(--muted);
   max-width: 500px;
-  margin: 18px auto;
+  margin: 20px auto;
 }
 
 .icon-green { color: var(--sage); }
@@ -83,13 +83,23 @@ img { max-width: 100%; display: block; }
   display: flex;
   gap: 5px;
   justify-content: center;
-  margin: 14px 0 20px;
+  margin: 16px 0 24px;
 }
 .gold-dashes span {
-  width: 14px;
+  width: 15px;
   height: 2.5px;
   background: var(--border-gold);
   opacity: 0.7;
+}
+
+/* ─── Uniform section spacing ─── */
+.save-section,
+.family-section,
+.story-section,
+.celebrations-section,
+.gallery-section,
+.venue-section {
+  border-top: 1px solid rgba(200, 167, 108, 0.15);
 }
 
 /* ─── Wine pill button ─── */
@@ -270,7 +280,7 @@ img { max-width: 100%; display: block; }
    ═══════════════════════════════════════════ */
 .save-section {
   text-align: center;
-  padding: 70px 24px;
+  padding: 80px 24px;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
@@ -383,7 +393,7 @@ img { max-width: 100%; display: block; }
    ═══════════════════════════════════════════ */
 .family-section {
   text-align: center;
-  padding: 70px 24px;
+  padding: 80px 24px;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
@@ -435,15 +445,36 @@ img { max-width: 100%; display: block; }
   line-height: 1.5;
 }
 
-.family-couple {
-  margin: 28px 0;
-  padding: 20px 0;
-  border-top: 1px solid rgba(200, 167, 108, 0.25);
-  border-bottom: 1px solid rgba(200, 167, 108, 0.25);
+.family-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(26px, 7vw, 38px);
+  color: var(--wine);
+  margin: 14px 0 0;
 }
 
-.family-couple .heading-i {
-  font-size: clamp(30px, 8vw, 46px);
+.family-separator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 32px 0;
+}
+
+.family-separator span:first-child,
+.family-separator span:last-child {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-gold), transparent);
+}
+
+.family-separator span:nth-child(2) {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  opacity: 0.6;
+  flex-shrink: 0;
 }
 
 /* ═══════════════════════════════════════════
@@ -451,7 +482,7 @@ img { max-width: 100%; display: block; }
    ═══════════════════════════════════════════ */
 .story-section {
   text-align: center;
-  padding: 70px 24px;
+  padding: 80px 24px;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
@@ -482,7 +513,7 @@ img { max-width: 100%; display: block; }
    ═══════════════════════════════════════════ */
 .celebrations-section {
   text-align: center;
-  padding: 70px 0;
+  padding: 80px 0;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
@@ -599,7 +630,7 @@ img { max-width: 100%; display: block; }
    ═══════════════════════════════════════════ */
 .gallery-section {
   text-align: center;
-  padding: 70px 20px;
+  padding: 80px 24px;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
@@ -641,7 +672,7 @@ img { max-width: 100%; display: block; }
    ═══════════════════════════════════════════ */
 .venue-section {
   text-align: center;
-  padding: 70px 24px;
+  padding: 80px 24px;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
     var(--paper);
