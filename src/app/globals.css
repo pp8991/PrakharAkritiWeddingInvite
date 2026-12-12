@@ -211,6 +211,7 @@ img { max-width: 100%; display: block; }
   width: clamp(200px, 55vw, 280px);
   height: clamp(200px, 55vw, 280px);
   margin: 0 auto;
+  background: transparent;
 }
 
 /* Each half clips 50% of the logo */
@@ -235,6 +236,8 @@ img { max-width: 100%; display: block; }
   height: 100% !important;
   object-fit: contain;
   filter: drop-shadow(0 8px 24px rgba(140, 100, 50, 0.15));
+  background: none !important;
+  mix-blend-mode: multiply;
 }
 
 /* When splitting: halves move apart, scale up, fade out */
