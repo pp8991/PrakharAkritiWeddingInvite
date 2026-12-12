@@ -691,6 +691,26 @@ img { max-width: 100%; display: block; }
 }
 
 /* ═══════════════════════════════════════════
+   HASHTAG
+   ═══════════════════════════════════════════ */
+.hashtag-section {
+  text-align: center;
+  padding: 80px 24px;
+  background:
+    repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
+    var(--paper);
+  border-top: 1px solid rgba(200, 167, 108, 0.15);
+}
+
+.hashtag-big {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 10vw, 60px) !important;
+  font-weight: 500;
+  color: var(--ink) !important;
+  letter-spacing: 0.02em;
+}
+
+/* ═══════════════════════════════════════════
    CLOSING — Saptapadi blessing
    ═══════════════════════════════════════════ */
 .closing {
