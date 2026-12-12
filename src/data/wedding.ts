@@ -1,4 +1,4 @@
-export type EventKey = "roka" | "mehndi" | "engagement" | "haldi" | "wedding" | "reception";
+export type EventKey = "godhbharai" | "roka" | "mehndi" | "engagement" | "haldi" | "wedding" | "reception";
 
 export interface WeddingEvent {
   key: EventKey;
@@ -24,11 +24,23 @@ export const wedding = {
   hashtag: "#PrAkriti",
   weddingDate: "2027-02-22T18:30:00",
   events: {
-    roka: {
-      key: "roka" as EventKey,
-      title: "Roka & Baraksha",
+    godhbharai: {
+      key: "godhbharai" as EventKey,
+      title: "GodhBharai",
       date: "21 February 2027",
       time: "11:00 AM Onwards",
+      venue: "Riddhi Siddhi Resorts",
+      location: "Prayagraj",
+      dressCode: "Traditional Festive Wear",
+      note: "A sacred ceremony to shower the bride with blessings, love and good wishes for her new journey.",
+      image: "/images/event-godhbharai.jpg",
+      mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
+    },
+    roka: {
+      key: "roka" as EventKey,
+      title: "Baraksha / Tilak",
+      date: "21 February 2027",
+      time: "2:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
       dressCode: "Traditional Festive Wear",
@@ -43,7 +55,7 @@ export const wedding = {
       time: "4:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Shades of Green",
+      dressCode: "Vibrant Greens & Floral Hues",
       note: "Let the colours of mehndi paint our hearts with love and joy as we begin this beautiful celebration.",
       image: "/images/event-mehndi.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
@@ -55,7 +67,7 @@ export const wedding = {
       time: "8:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Formal Suits/Shimmer/Shiny",
+      dressCode: "Formal Suits & Cocktail Gowns",
       note: "An evening of celebration as two hearts and families come together with rings and blessings.",
       image: "/images/event-engagement.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
@@ -108,7 +120,7 @@ export const variants = {
   complete: {
     label: "Complete Celebration",
     subtitle: "Every celebration, every cherished moment",
-    events: ["roka", "mehndi", "engagement", "haldi", "wedding"] as EventKey[]
+    events: ["godhbharai", "roka", "mehndi", "engagement", "haldi", "wedding"] as EventKey[]
   },
   "wedding-reception": {
     label: "Wedding & Reception",
