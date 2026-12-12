@@ -400,7 +400,9 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             {selectedEvents.map((event, index) => (
               <div key={event.key}>
                 <Reveal className="event-item">
-                  <h3 className="event-title">{event.title}</h3>
+                  <h3 className="event-title">{event.title.includes("&") ? event.title.split("&").map((part, i, arr) => (
+                    <span key={i}>{part.trim()}{i < arr.length - 1 && <span className="amp"> &amp; </span>}</span>
+                  )) : event.title}</h3>
 
                   <div className="event-img-wrap">
                     <Image src={event.image} alt={event.title} fill className="event-img"
