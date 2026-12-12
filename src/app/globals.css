@@ -174,52 +174,159 @@ img { max-width: 100%; display: block; }
 }
 
 /* ═══════════════════════════════════════════
-   COVER (cream bg with scroll)
+   COVER — Logo-centric opening
    ═══════════════════════════════════════════ */
 .cover {
   position: fixed; inset: 0; z-index: 100;
   display: flex; align-items: center; justify-content: center;
   cursor: pointer; overflow: hidden;
 }
+
 .cover-texture {
   position: absolute; inset: 0;
   background:
     repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.05) 2.5px, rgba(190,170,140,0.05) 3.5px),
-    radial-gradient(ellipse at center, #faf4e8 0%, #f0e6d4 65%, #e8dcc8 100%);
+    radial-gradient(ellipse at center, #faf4e8 0%, #f0e6d4 60%, #e8dcc8 100%);
 }
-.corner-ornament { position: absolute; z-index: 1; pointer-events: none; }
-.corner-ornament-tl { top: -8px; left: -8px; width: 130px; height: 230px; }
-.corner-ornament-tr { top: -8px; right: -8px; width: 130px; height: 230px; transform: scaleX(-1); }
+
 .cover-content {
   position: relative; z-index: 2; text-align: center;
   padding: 40px 24px; display: flex; flex-direction: column;
   align-items: center; justify-content: center;
   min-height: 100svh; width: 100%;
 }
+
+.cover-eyebrow-hindi {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+/* Logo split container */
+.cover-logo-split {
+  position: relative;
+  width: clamp(200px, 55vw, 280px);
+  height: clamp(200px, 55vw, 280px);
+  margin: 0 auto;
+}
+
+/* Each half clips 50% of the logo */
+.logo-half {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity 0.8s ease 0.4s;
+}
+
+.logo-half-left {
+  clip-path: inset(0 0 50% 0);
+}
+
+.logo-half-right {
+  clip-path: inset(50% 0 0 0);
+}
+
+.cover-logo-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 24px rgba(140, 100, 50, 0.15));
+}
+
+/* When splitting: halves move apart, scale up, fade out */
+.logo-split-open .logo-half-left {
+  transform: translateY(-70%) scale(1.4);
+  opacity: 0;
+}
+
+.logo-split-open .logo-half-right {
+  transform: translateY(70%) scale(1.4);
+  opacity: 0;
+}
+
+/* Golden shimmer sweep */
+.cover-logo-shimmer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: 50%;
+  background: linear-gradient(
+    105deg,
+    transparent 35%,
+    rgba(220, 190, 130, 0.25) 45%,
+    rgba(255, 230, 160, 0.35) 50%,
+    rgba(220, 190, 130, 0.25) 55%,
+    transparent 65%
+  );
+  background-size: 250% 100%;
+  animation: shimmer-sweep 3.5s ease-in-out 1.5s infinite;
+  transition: opacity 0.5s ease;
+}
+
+.logo-split-open .cover-logo-shimmer {
+  opacity: 0;
+}
+
+@keyframes shimmer-sweep {
+  0% { background-position: -100% 0; }
+  40% { background-position: 200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Golden glow ring */
+.cover-logo-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 167, 108, 0.2);
+  pointer-events: none;
+  animation: glow-pulse 3s ease-in-out 2s infinite;
+  transition: opacity 0.5s ease;
+}
+
+.logo-split-open .cover-logo-ring {
+  opacity: 0;
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.02); }
+}
+
+/* Fade out text when opening */
+.cover-opening .cover-eyebrow-hindi,
+.cover-opening .cover-label,
+.cover-opening .gold-dashes,
+.cover-opening .cover-tap {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
 .cover-label {
-  font-family: 'DM Sans', sans-serif; font-weight: 400;
-  font-size: 11px; letter-spacing: 0.28em; color: #8a7a60; margin-bottom: 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: #8a7a60;
+  margin: 24px 0 4px;
 }
-.cover-names {
-  font-family: 'Cormorant Garamond', serif; font-style: italic;
-  font-weight: 500; font-size: clamp(36px, 10vw, 58px);
-  color: var(--wine); line-height: 1.15; margin: 0;
-}
-.cover-amp { font-family: 'DM Sans', sans-serif; font-style: italic; font-weight: 300; color: var(--gold); margin: 0 6px; }
-.wedding-scroll-svg {
-  width: min(280px, 72vw); height: auto; display: block;
-  filter: drop-shadow(0 4px 10px rgba(100,80,50,0.1));
-  margin-top: 8px;
-}
+
 .cover-tap {
-  font-family: 'Cormorant Garamond', serif; font-size: 17px;
-  color: var(--gold); margin-top: 20px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  color: var(--gold);
+  margin-top: 28px;
   animation: pulse-tap 2.2s ease-in-out infinite;
 }
-.bottom-ornament { width: min(220px, 56vw); height: auto; margin-top: 20px; }
 
 @keyframes pulse-tap {
-  0%, 100% { opacity: 0.55; } 50% { opacity: 1; }
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
 }
 
 /* ═══════════════════════════════════════════
