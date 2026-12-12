@@ -330,6 +330,50 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             </Reveal>
           </section>
 
+          {/* ── FAMILY INVITATION ── */}
+          <section className="family-section">
+            <Reveal>
+              <p className="label-green">WITH THE BLESSINGS OF</p>
+              <GoldDashes />
+              <div className="family-card">
+                {(variant === "complete" || variant === "main") ? (
+                  <>
+                    <div className="family-side">
+                      <p className="family-label">Bride&apos;s Family</p>
+                      <p className="family-parents">Mr. Sudip Tiwari<br />&amp; Mrs. Minu Tiwari</p>
+                      <p className="family-invite">cordially invite you to celebrate<br />the wedding ceremony of their daughter</p>
+                    </div>
+                    <div className="family-couple">
+                      <h2 className="heading-i">Akriti <span className="amp">&amp;</span> Prakhar</h2>
+                    </div>
+                    <div className="family-side">
+                      <p className="family-label">Groom&apos;s Family</p>
+                      <p className="family-parents">Mr. Santosh Kumar Pandey<br />&amp; Mrs. Uma Pandey</p>
+                      <p className="family-invite">lovingly present their son</p>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div className="family-side">
+                      <p className="family-label">Groom&apos;s Family</p>
+                      <p className="family-parents">Mr. Santosh Kumar Pandey<br />&amp; Mrs. Uma Pandey</p>
+                      <p className="family-invite">cordially invite you to celebrate<br />the wedding ceremony of their son</p>
+                    </div>
+                    <div className="family-couple">
+                      <h2 className="heading-i">Prakhar <span className="amp">&amp;</span> Akriti</h2>
+                    </div>
+                    <div className="family-side">
+                      <p className="family-label">Bride&apos;s Family</p>
+                      <p className="family-parents">Mr. Sudip Tiwari<br />&amp; Mrs. Minu Tiwari</p>
+                      <p className="family-invite">lovingly present their daughter</p>
+                    </div>
+                  </>
+                )}
+              </div>
+              <GoldDashes />
+            </Reveal>
+          </section>
+
           {/* ── OUR STORY ── */}
           <section className="story-section">
             <Reveal>
