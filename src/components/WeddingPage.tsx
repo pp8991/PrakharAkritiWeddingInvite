@@ -341,15 +341,15 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                     <div className="family-side">
                       <p className="family-label">Bride&apos;s Family</p>
                       <p className="family-parents">Mr. Sudip Tiwari<br />&amp; Mrs. Minu Tiwari</p>
-                      <p className="family-invite">cordially invite you to celebrate<br />the wedding ceremony of their daughter</p>
+                      <p className="family-invite">Cordially invite you to celebrate the wedding of their beloved daughter</p>
+                      <h3 className="family-name">Akriti Tiwari</h3>
                     </div>
-                    <div className="family-couple">
-                      <h2 className="heading-i">Akriti <span className="amp">&amp;</span> Prakhar</h2>
-                    </div>
+                    <div className="family-separator"><span /><span /><span /></div>
                     <div className="family-side">
                       <p className="family-label">Groom&apos;s Family</p>
                       <p className="family-parents">Mr. Santosh Kumar Pandey<br />&amp; Mrs. Uma Pandey</p>
-                      <p className="family-invite">lovingly present their son</p>
+                      <p className="family-invite">Joyfully invite you to celebrate the wedding of their beloved son</p>
+                      <h3 className="family-name">Prakhar Pandey</h3>
                     </div>
                   </>
                 ) : (
@@ -357,15 +357,15 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                     <div className="family-side">
                       <p className="family-label">Groom&apos;s Family</p>
                       <p className="family-parents">Mr. Santosh Kumar Pandey<br />&amp; Mrs. Uma Pandey</p>
-                      <p className="family-invite">cordially invite you to celebrate<br />the wedding ceremony of their son</p>
+                      <p className="family-invite">Cordially invite you to celebrate the wedding of their beloved son</p>
+                      <h3 className="family-name">Prakhar Pandey</h3>
                     </div>
-                    <div className="family-couple">
-                      <h2 className="heading-i">Prakhar <span className="amp">&amp;</span> Akriti</h2>
-                    </div>
+                    <div className="family-separator"><span /><span /><span /></div>
                     <div className="family-side">
                       <p className="family-label">Bride&apos;s Family</p>
                       <p className="family-parents">Mr. Sudip Tiwari<br />&amp; Mrs. Minu Tiwari</p>
-                      <p className="family-invite">lovingly present their daughter</p>
+                      <p className="family-invite">Joyfully invite you to celebrate the wedding of their beloved daughter</p>
+                      <h3 className="family-name">Akriti Tiwari</h3>
                     </div>
                   </>
                 )}
@@ -401,11 +401,6 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             {selectedEvents.map((event, index) => (
               <div key={event.key}>
                 <Reveal className="event-item">
-                  <div className="event-num-row">
-                    <span className="num-line" />
-                    <span className="num-text">0{index + 1}</span>
-                    <span className="num-line" />
-                  </div>
                   <h3 className="event-title">{event.title}</h3>
 
                   <div className="event-img-wrap">
