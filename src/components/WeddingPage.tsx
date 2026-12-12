@@ -298,7 +298,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               <div className="hero-text">
                 <div className="ganesh">{"ॐ"}</div>
                 <p className="label-text">|| {"श्री गणेशाय नमः"} ||</p>
-                <p className="label-green">TOGETHER WITH THEIR FAMILIES</p>
+                <p className="label-text">{"शुभारंभः"}</p>
                 <h1 className="hero-names">Akriti <span className="amp">&amp;</span> Prakhar</h1>
               </div>
             </Reveal>
@@ -325,7 +325,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 </div>
                 <PaisleyPendant flip />
               </div>
-              <p className="label-green" style={{ marginTop: 32 }}>COUNTING DOWN TO THE PHERAS</p>
+              <p className="label-green" style={{ marginTop: 32 }}>COUNTDOWN BEGINS</p>
               <Countdown targetDate={wedding.weddingDate} />
             </Reveal>
           </section>
@@ -393,7 +393,6 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
           {/* ── THE CELEBRATIONS ── */}
           <section className="celebrations-section">
             <Reveal>
-              <p className="label-green">PROGRAMME</p>
               <h2 className="heading-i">The Celebrations</h2>
               <GoldDashes />
             </Reveal>
@@ -459,6 +458,16 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 target="_blank" rel="noreferrer">
                 <Send size={14} /> GET DIRECTIONS
               </a>
+            </Reveal>
+          </section>
+
+          {/* ── HASHTAG ── */}
+          <section className="hashtag-section">
+            <Reveal>
+              <p className="label-green">SHARE THE MOMENTS</p>
+              <h2 className="hashtag-big">{wedding.hashtag}</h2>
+              <p className="body-text">Tag your photos and stories so we can relive every moment.</p>
+              <CopyHashtag hashtag={wedding.hashtag} />
             </Reveal>
           </section>
 
