@@ -660,6 +660,35 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.15em;
 }
 
+/* Day header for multi-day celebrations */
+.day-header {
+  text-align: center;
+  margin: 48px 0 24px;
+  padding: 0 24px;
+}
+
+.day-badge {
+  display: inline-block;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: clamp(14px, 4vw, 18px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--wine, #6b2737);
+  padding: 6px 28px;
+  border-radius: 24px;
+  margin-bottom: 8px;
+}
+
+.day-date {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: clamp(22px, 6vw, 32px);
+  color: var(--wine, #6b2737);
+  margin: 4px 0 8px;
+}
+
 .event-title {
   font-family: 'Cormorant Garamond', serif;
   font-style: italic;
