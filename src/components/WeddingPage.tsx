@@ -435,33 +435,53 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               <GoldDashes />
             </Reveal>
 
-            {selectedEvents.map((event, index) => (
-              <div key={event.key}>
-                <Reveal className="event-item">
-                  <h3 className="event-title">{event.title.includes("&") ? event.title.split("&").map((part, i, arr) => (
-                    <span key={i}>{part.trim()}{i < arr.length - 1 && <span className="amp"> &amp; </span>}</span>
-                  )) : event.title}</h3>
+            {(() => {
+              let lastDay = "";
+              return selectedEvents.map((event, index) => {
+                const isDay1 = event.date.includes("21");
+                const isDay2 = event.date.includes("22");
+                const dayLabel = isDay1 ? "Day 1" : isDay2 ? "Day 2" : "";
+                const dayDate = isDay1 ? "21st February" : isDay2 ? "22nd February" : "";
+                const showDayHeader = dayLabel && dayLabel !== lastDay;
+                if (dayLabel) lastDay = dayLabel;
 
-                  <div className="event-img-wrap">
-                    <Image src={event.image} alt={event.title} fill className="event-img"
-                      sizes="100vw"
-                      onError={(e) => { (e.currentTarget as HTMLImageElement).style.opacity = "0"; }} />
+                return (
+                  <div key={event.key}>
+                    {showDayHeader && (
+                      <Reveal className="day-header">
+                        <div className="day-badge">{dayLabel}</div>
+                        <p className="day-date">{dayDate}</p>
+                        <GoldDashes count={5} />
+                      </Reveal>
+                    )}
+
+                    <Reveal className="event-item">
+                      <h3 className="event-title">{event.title.includes("&") ? event.title.split("&").map((part, i, arr) => (
+                        <span key={i}>{part.trim()}{i < arr.length - 1 && <span className="amp"> &amp; </span>}</span>
+                      )) : event.title}</h3>
+
+                      <div className="event-img-wrap">
+                        <Image src={event.image} alt={event.title} fill className="event-img"
+                          sizes="100vw"
+                          onError={(e) => { (e.currentTarget as HTMLImageElement).style.opacity = "0"; }} />
+                      </div>
+
+                      <div className="event-info">
+                        <p><Calendar size={15} className="icon-green" /> {event.date} &middot; <Clock size={15} className="icon-green" /> {event.time}</p>
+                        <p><MapPin size={15} className="icon-green" /> {event.venue}, {event.location}</p>
+                        <a className="directions-link" href={event.mapUrl} target="_blank" rel="noreferrer">
+                          <Send size={14} /> Get directions
+                        </a>
+                        <p className="dress-row">{"👗"} {event.dressCode}</p>
+                      </div>
+                      <p className="event-desc">{event.note}</p>
+                    </Reveal>
+
+                    {index < selectedEvents.length - 1 && <FloralDivider />}
                   </div>
-
-                  <div className="event-info">
-                    <p><Calendar size={15} className="icon-green" /> {event.date} &middot; <Clock size={15} className="icon-green" /> {event.time}</p>
-                    <p><MapPin size={15} className="icon-green" /> {event.venue}, {event.location}</p>
-                    <a className="directions-link" href={event.mapUrl} target="_blank" rel="noreferrer">
-                      <Send size={14} /> Get directions
-                    </a>
-                    <p className="dress-row">{"👗"} {event.dressCode}</p>
-                  </div>
-                  <p className="event-desc">{event.note}</p>
-                </Reveal>
-
-                {index < selectedEvents.length - 1 && <FloralDivider />}
-              </div>
-            ))}
+                );
+              });
+            })()}
           </section>
 
           {/* ── GALLERY ── */}
