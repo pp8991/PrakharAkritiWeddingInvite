@@ -550,7 +550,9 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
 
                 {(variant === "wedding-reception" || variant === "reception") ? (
                   <>
-                    <h3 className="family-head-name">{"डॉ. कृष्ण कुमार पाण्डेय"}</h3>
+                    <div className="family-members-group" style={{ marginTop: 20 }}>
+                      <p className="family-member-name">{"डॉ. कृष्ण कुमार पाण्डेय"}</p>
+                    </div>
                     <div className="family-members-group">
                       <p className="family-member-name">{"अनिल कुमार पाण्डेय"}</p>
                       <p className="family-member-name">{"संजय कुमार पाण्डेय"}</p>
@@ -560,8 +562,10 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                   </>
                 ) : (
                   <>
-                    <h3 className="family-head-name">{"श्रीमती रमा देवी तिवारी"}</h3>
-                    <h3 className="family-head-name">{"पत्नी स्वर्गीय श्री चन्द्रशेखर तिवारी"}</h3>
+                    <div className="family-members-group" style={{ marginTop: 20 }}>
+                      <p className="family-member-name">{"श्रीमती रामा देवी तिवारी"}</p>
+                      <p className="family-member-name">{"पत्नी स्वर्गीय श्री चन्द्रशेखर तिवारी"}</p>
+                    </div>
                     <div className="family-members-group">
                       <p className="family-member-name">{"कमलेश चन्द्र तिवारी"}</p>
                       <p className="family-member-name">{"राकेश कुमार तिवारी"}</p>
