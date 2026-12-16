@@ -908,6 +908,71 @@ img { max-width: 100%; display: block; }
   letter-spacing: 0.3em;
 }
 
+/* Family closing block */
+.closing-family {
+  text-align: center;
+  margin: 28px 0 10px;
+}
+
+.family-closing-label {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: clamp(18px, 5vw, 24px);
+  color: var(--wine, #6b2737);
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+
+.family-head-name {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-weight: 700;
+  font-size: clamp(22px, 6vw, 30px);
+  color: var(--navy, #2c3e50);
+  margin: 20px 0 0;
+}
+
+.family-head-name + .family-head-name {
+  margin-top: 2px;
+  font-size: clamp(18px, 5vw, 24px);
+}
+
+.family-head-subtitle {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: 14px;
+  color: var(--muted, #8a7e6b);
+  margin: 0 0 6px;
+}
+
+.family-members-group {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.family-member-name {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: clamp(16px, 4.5vw, 20px);
+  color: var(--navy, #2c3e50);
+  margin: 0;
+}
+
+.family-collective {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-style: italic;
+  font-size: clamp(15px, 4vw, 18px);
+  color: var(--wine, #6b2737);
+  margin: 16px 0 2px;
+}
+
+.family-collective-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: clamp(14px, 3.5vw, 17px);
+  color: var(--muted, #8a7e6b);
+  margin: 2px 0 0;
+}
+
 .blessing-footer {
   font-family: 'Noto Serif Devanagari', serif;
   font-size: 15px;
