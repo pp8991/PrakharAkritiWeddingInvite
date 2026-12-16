@@ -953,7 +953,7 @@ img { max-width: 100%; display: block; }
 .family-member-name {
   font-family: 'Noto Serif Devanagari', serif;
   font-size: clamp(16px, 4.5vw, 20px);
-  color: var(--navy, #2c3e50);
+  color: var(--green, #5a7d6a);
   margin: 0;
 }
 
