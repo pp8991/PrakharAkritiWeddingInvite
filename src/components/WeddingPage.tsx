@@ -544,8 +544,33 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 {"दो परिवारों का मिलन, दो दिलों का संगम,"}<br />
                 {"आपके आशीर्वाद से सजेगा हमारा हर आने वाला कल।"}
               </p>
-              <h2 className="heading-i closing-names">Akriti <span className="amp">&amp;</span> Prakhar</h2>
-              <p className="label-green closing-gratitude">WITH LOVE AND GRATITUDE</p>
+              <div className="closing-family">
+                <p className="family-closing-label">{"सस्नेह एवं सादर"}</p>
+                <GoldDashes count={5} />
+
+                {(variant === "wedding-reception" || variant === "reception") ? (
+                  <>
+                    <h3 className="family-head-name">{"डॉ. कृष्ण कुमार पाण्डेय"}</h3>
+                    <div className="family-members-group">
+                      <p className="family-member-name">{"अनिल कुमार पाण्डेय"}</p>
+                      <p className="family-member-name">{"संजय कुमार पाण्डेय"}</p>
+                      <p className="family-member-name">{"राजीव कुमार पाण्डेय"}</p>
+                    </div>
+                    <p className="family-collective">{"एवं समस्त पाण्डेय परिवार"}</p>
+                  </>
+                ) : (
+                  <>
+                    <h3 className="family-head-name">{"श्रीमती रमा देवी तिवारी"}</h3>
+                    <h3 className="family-head-name">{"पत्नी स्वर्गीय श्री चन्द्रशेखर तिवारी"}</h3>
+                    <div className="family-members-group">
+                      <p className="family-member-name">{"कमलेश चन्द्र तिवारी"}</p>
+                      <p className="family-member-name">{"राकेश कुमार तिवारी"}</p>
+                    </div>
+                    <p className="family-collective">{"एवं समस्त तिवारी परिवार"}</p>
+                  </>
+                )}
+              </div>
+
               <GoldDashes />
               <p className="blessing-footer">
                 {"आपकी उपस्थिति और आशीर्वाद हमारे इस नए सफ़र को और भी ख़ास बनाएँगे।"}
