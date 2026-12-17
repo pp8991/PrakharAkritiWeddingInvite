@@ -531,6 +531,45 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             </Reveal>
           </section>
 
+          {/* ── IN LOVING MEMORY & BLESSINGS (reception variants only) ── */}
+          {(variant === "wedding-reception" || variant === "reception") && (
+            <section className="memory-blessings-section">
+              <Reveal>
+                <FloralDivider />
+                <div className="memory-blessings-card">
+                  <div className="memory-card-corner mc-tl" />
+                  <div className="memory-card-corner mc-tr" />
+                  <div className="memory-card-corner mc-bl" />
+                  <div className="memory-card-corner mc-br" />
+
+                  <div className="memory-block">
+                    <div className="memory-icon">{"🙏"}</div>
+                    <p className="memory-heading">IN LOVING MEMORY OF</p>
+                    <GoldDashes count={5} />
+                    <p className="memory-name">Late Shri Daya Nath Pandey Ji</p>
+                    <p className="memory-name">Late Smt. Sarla Pandey Ji</p>
+                    <p className="memory-relation">(Dada-Dadi)</p>
+                    <p className="memory-verse">{"हर पल आपकी यादें हमारे साथ हैं"}</p>
+                  </div>
+
+                  <div className="blessings-divider">
+                    <span /><span className="bd-diamond" /><span />
+                  </div>
+
+                  <div className="blessings-block">
+                    <div className="memory-icon">{"✨"}</div>
+                    <p className="memory-heading blessings-heading">WITH THE LOVING BLESSINGS OF</p>
+                    <GoldDashes count={5} />
+                    <p className="memory-name">Shri Devendra Dutta Mishra Ji</p>
+                    <p className="memory-name">Smt. Savitri Mishra Ji</p>
+                    <p className="memory-relation">(Nana-Nani)</p>
+                  </div>
+                </div>
+                <FloralDivider />
+              </Reveal>
+            </section>
+          )}
+
           {/* ── CLOSING — Saptapadi blessing ── */}
           <footer className="closing">
             <Reveal>
