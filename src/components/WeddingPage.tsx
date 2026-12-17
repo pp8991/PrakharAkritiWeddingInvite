@@ -584,18 +584,27 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 {"आपके आशीर्वाद से सजेगा हमारा हर आने वाला कल।"}
               </p>
               <div className="closing-family">
-                <p className="family-closing-label">{"सस्नेह एवं सादर"}</p>
                 <GoldDashes count={5} />
+                <p className="family-closing-label" style={{ marginTop: 12, marginBottom: 4 }}>{"विनीत"}</p>
+                <p className="family-member-name" style={{ marginBottom: 0 }}>{"डॉ. कृष्ण कुमार पाण्डेय"}</p>
 
                 {(variant === "wedding-reception" || variant === "reception") ? (
                   <>
-                    <div className="family-members-group" style={{ marginTop: 20 }}>
-                      <p className="family-member-name">{"डॉ. कृष्ण कुमार पाण्डेय"}</p>
-                    </div>
-                    <div className="family-members-group">
-                      <p className="family-member-name">{"अनिल कुमार पाण्डेय"}</p>
-                      <p className="family-member-name">{"संजय कुमार पाण्डेय"}</p>
-                      <p className="family-member-name">{"राजीव कुमार पाण्डेय"}</p>
+                    <div className="family-closing-columns">
+                      <div className="family-closing-left">
+                        <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह एवं सादर"}</p>
+                        <div className="family-members-group">
+                          <p className="family-member-name">{"अनिल कुमार पाण्डेय"}</p>
+                          <p className="family-member-name">{"संजय कुमार पाण्डेय"}</p>
+                          <p className="family-member-name">{"राजीव कुमार पाण्डेय"}</p>
+                        </div>
+                      </div>
+                      <div className="family-closing-right">
+                        <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह आग्रह"}</p>
+                        <div className="family-members-group">
+                          <p className="family-member-name">{"अंकित, अंकुर, अर्पित, हर्षित, आशु, सौरभ, चब्बी, चिनू, निष्ठा पाण्डेय, आद्या, आरना, निमेष एवं कौस्तुभ"}</p>
+                        </div>
+                      </div>
                     </div>
                     <p className="family-collective">{"एवं समस्त पाण्डेय परिवार"}</p>
                   </>
