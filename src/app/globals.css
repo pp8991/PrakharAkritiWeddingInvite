@@ -588,6 +588,151 @@ img { max-width: 100%; display: block; }
 }
 
 /* ═══════════════════════════════════════════
+   IN LOVING MEMORY & BLESSINGS
+   ═══════════════════════════════════════════ */
+
+.memory-blessings-section {
+  text-align: center;
+  padding: 80px 24px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(200,167,108,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 100%, rgba(212,160,160,0.06) 0%, transparent 60%),
+    repeating-linear-gradient(0deg, transparent, transparent 2.5px, rgba(190,170,140,0.04) 2.5px, rgba(190,170,140,0.04) 3.5px),
+    var(--paper);
+}
+
+.memory-blessings-card {
+  position: relative;
+  max-width: 480px;
+  margin: 32px auto;
+  padding: 40px 28px;
+  border: 1px solid rgba(200, 167, 108, 0.35);
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(200,167,108,0.06) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(250,246,236,0.5) 0%, rgba(237,228,208,0.3) 100%);
+}
+
+.memory-blessings-card::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(200, 167, 108, 0.18);
+  pointer-events: none;
+}
+
+/* Decorative corners */
+.memory-card-corner {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+}
+.memory-card-corner::before,
+.memory-card-corner::after {
+  content: "";
+  position: absolute;
+  background: var(--gold);
+  opacity: 0.5;
+}
+.memory-card-corner::before { width: 24px; height: 1.5px; }
+.memory-card-corner::after  { width: 1.5px; height: 24px; }
+
+.mc-tl { top: -1px; left: -1px; }
+.mc-tl::before { top: 0; left: 0; }
+.mc-tl::after  { top: 0; left: 0; }
+
+.mc-tr { top: -1px; right: -1px; }
+.mc-tr::before { top: 0; right: 0; }
+.mc-tr::after  { top: 0; right: 0; }
+
+.mc-bl { bottom: -1px; left: -1px; }
+.mc-bl::before { bottom: 0; left: 0; }
+.mc-bl::after  { bottom: 0; left: 0; }
+
+.mc-br { bottom: -1px; right: -1px; }
+.mc-br::before { bottom: 0; right: 0; }
+.mc-br::after  { bottom: 0; right: 0; }
+
+.memory-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+  filter: grayscale(0.2);
+}
+
+.memory-block,
+.blessings-block {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.memory-heading {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--wine);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.blessings-heading {
+  color: var(--sage);
+}
+
+.memory-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(19px, 5vw, 24px);
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.6;
+  margin: 2px 0;
+}
+
+.memory-relation {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 10px;
+  letter-spacing: 0.06em;
+}
+
+.memory-verse {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--wine);
+  margin-top: 14px;
+  opacity: 0.7;
+  letter-spacing: 0.02em;
+}
+
+.blessings-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 260px;
+  margin: 8px auto;
+}
+
+.blessings-divider span:first-child,
+.blessings-divider span:last-child {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-gold), transparent);
+}
+
+.blessings-divider .bd-diamond {
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  opacity: 0.5;
+  flex-shrink: 0;
+  transform: rotate(45deg);
+}
+
+/* ═══════════════════════════════════════════
    OUR STORY
    ═══════════════════════════════════════════ */
 .story-section {
