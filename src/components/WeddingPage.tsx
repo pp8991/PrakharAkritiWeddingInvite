@@ -602,7 +602,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                       <div className="family-closing-right">
                         <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह आग्रह"}</p>
                         <div className="family-members-group">
-                          <p className="family-member-name">{"अंकित, अंकुर, अर्पित, हर्षित, आशु, सौरभ, चब्बी, चिनू, निष्ठा पाण्डेय, आद्या, आरना, निमेष एवं कौस्तुभ"}</p>
+                          <p className="family-member-name">{"अंकित, अंकुर, अर्पित, हर्षित, आशु, सौरभ, चब्बी, चिनू, निष्ठा पाण्डेय, अक्षत, आद्या, आरना, निमेष एवं कौस्तुभ"}</p>
                         </div>
                       </div>
                     </div>
