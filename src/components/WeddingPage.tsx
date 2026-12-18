@@ -531,44 +531,73 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
             </Reveal>
           </section>
 
-          {/* ── IN LOVING MEMORY & BLESSINGS (reception variants only) ── */}
-          {(variant === "wedding-reception" || variant === "reception") && (
-            <section className="memory-blessings-section">
-              <Reveal>
-                <FloralDivider />
-                <div className="memory-blessings-card">
-                  <div className="memory-card-corner mc-tl" />
-                  <div className="memory-card-corner mc-tr" />
-                  <div className="memory-card-corner mc-bl" />
-                  <div className="memory-card-corner mc-br" />
+          {/* ── IN LOVING MEMORY & BLESSINGS ── */}
+          <section className="memory-blessings-section">
+            <Reveal>
+              <FloralDivider />
+              <div className="memory-blessings-card">
+                <div className="memory-card-corner mc-tl" />
+                <div className="memory-card-corner mc-tr" />
+                <div className="memory-card-corner mc-bl" />
+                <div className="memory-card-corner mc-br" />
 
-                  <div className="memory-block">
-                    <div className="memory-icon">{"🙏"}</div>
-                    <p className="memory-heading">IN LOVING MEMORY OF</p>
-                    <GoldDashes count={5} />
-                    <p className="memory-name">Late Shri Daya Nath Pandey Ji</p>
-                    <p className="memory-name">Late Smt. Sarla Pandey Ji</p>
-                    <p className="memory-relation">(Dada-Dadi)</p>
-                    <p className="memory-verse">{"हर पल आपकी यादें हमारे साथ हैं"}</p>
-                  </div>
+                {(variant === "wedding-reception" || variant === "reception") ? (
+                  <>
+                    <div className="memory-block">
+                      <div className="memory-icon">{"🙏"}</div>
+                      <p className="memory-heading">IN LOVING MEMORY OF</p>
+                      <GoldDashes count={5} />
+                      <p className="memory-name">Late Shri Daya Nath Pandey Ji</p>
+                      <p className="memory-name">Late Smt. Sarla Pandey Ji</p>
+                      <p className="memory-relation">(Dada-Dadi)</p>
+                      <p className="memory-verse">{"हर पल आपकी यादें हमारे साथ हैं"}</p>
+                    </div>
 
-                  <div className="blessings-divider">
-                    <span /><span className="bd-diamond" /><span />
-                  </div>
+                    <div className="blessings-divider">
+                      <span /><span className="bd-diamond" /><span />
+                    </div>
 
-                  <div className="blessings-block">
-                    <div className="memory-icon">{"✨"}</div>
-                    <p className="memory-heading blessings-heading">WITH THE LOVING BLESSINGS OF</p>
-                    <GoldDashes count={5} />
-                    <p className="memory-name">Shri Devendra Dutta Mishra Ji</p>
-                    <p className="memory-name">Smt. Savitri Mishra Ji</p>
-                    <p className="memory-relation">(Nana-Nani)</p>
-                  </div>
-                </div>
-                <FloralDivider />
-              </Reveal>
-            </section>
-          )}
+                    <div className="blessings-block">
+                      <div className="memory-icon">{"✨"}</div>
+                      <p className="memory-heading blessings-heading">WITH THE LOVING BLESSINGS OF</p>
+                      <GoldDashes count={5} />
+                      <p className="memory-name">Shri Devendra Dutta Mishra Ji</p>
+                      <p className="memory-name">Smt. Savitri Mishra Ji</p>
+                      <p className="memory-relation">(Nana-Nani)</p>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div className="memory-block">
+                      <div className="memory-icon">{"🙏"}</div>
+                      <p className="memory-heading">IN LOVING MEMORY OF</p>
+                      <GoldDashes count={5} />
+                      <p className="memory-name">Late Shri Chandra Shekhar Tiwari</p>
+                      <p className="memory-relation">(Dada)</p>
+                      <p className="memory-verse" style={{ marginTop: 12 }} />
+                      <p className="memory-name">Late Shri Hari Nath Pandey</p>
+                      <p className="memory-name">Late Smt. Madhuri Pandey</p>
+                      <p className="memory-relation">(Nana-Nani)</p>
+                      <p className="memory-verse">{"हर पल आपकी यादें हमारे साथ हैं"}</p>
+                    </div>
+
+                    <div className="blessings-divider">
+                      <span /><span className="bd-diamond" /><span />
+                    </div>
+
+                    <div className="blessings-block">
+                      <div className="memory-icon">{"✨"}</div>
+                      <p className="memory-heading blessings-heading">WITH THE LOVING BLESSINGS OF</p>
+                      <GoldDashes count={5} />
+                      <p className="memory-name">Smt. Rama Devi Tiwari</p>
+                      <p className="memory-relation">(Dadi)</p>
+                    </div>
+                  </>
+                )}
+              </div>
+              <FloralDivider />
+            </Reveal>
+          </section>
 
           {/* ── CLOSING — Saptapadi blessing ── */}
           <footer className="closing">
@@ -585,11 +614,11 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               </p>
               <div className="closing-family">
                 <GoldDashes count={5} />
-                <p className="family-closing-label" style={{ marginTop: 12, marginBottom: 4 }}>{"विनीत"}</p>
-                <p className="family-member-name" style={{ marginBottom: 0 }}>{"डॉ. कृष्ण कुमार पाण्डेय"}</p>
 
                 {(variant === "wedding-reception" || variant === "reception") ? (
                   <>
+                    <p className="family-closing-label" style={{ marginTop: 12, marginBottom: 4 }}>{"विनीत"}</p>
+                    <p className="family-member-name" style={{ marginBottom: 0 }}>{"डॉ. कृष्ण कुमार पाण्डेय"}</p>
                     <div className="family-closing-columns">
                       <div className="family-closing-left">
                         <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह एवं सादर"}</p>
@@ -602,7 +631,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                       <div className="family-closing-right">
                         <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह आग्रह"}</p>
                         <div className="family-members-group">
-                          <p className="family-member-name">{"अंकित, अंकुर, अर्पित, हर्षित, आशु, सौरभ, चब्बी, चिनू, निष्ठा पाण्डेय, अक्षत, आद्या, आरना, निमेष एवं कौस्तुभ"}</p>
+                          <p className="family-member-name">{"अंकित, अंकुर, अर्पित, हर्षित, आशु, सौरभ, चब्बी, चिनू, निष्ठा पाण्डेय, आद्या, आरना, निमेष एवं कौस्तुभ"}</p>
                         </div>
                       </div>
                     </div>
@@ -610,13 +639,21 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                   </>
                 ) : (
                   <>
-                    <div className="family-members-group" style={{ marginTop: 20 }}>
-                      <p className="family-member-name">{"श्रीमती रामा देवी तिवारी"}</p>
-                      <p className="family-member-name">{"पत्नी स्वर्गीय श्री चन्द्रशेखर तिवारी"}</p>
-                    </div>
-                    <div className="family-members-group">
-                      <p className="family-member-name">{"कमलेश चन्द्र तिवारी"}</p>
-                      <p className="family-member-name">{"राकेश कुमार तिवारी"}</p>
+                    <p className="family-closing-label" style={{ marginTop: 12, marginBottom: 4 }}>{"विनीत"}</p>
+                    <p className="family-member-name" style={{ marginBottom: 0 }}>{"श्री कमलेश चन्द्र तिवारी"}</p>
+                    <div className="family-closing-columns">
+                      <div className="family-closing-left">
+                        <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह एवं सादर"}</p>
+                        <div className="family-members-group">
+                          <p className="family-member-name">{"डॉ. राजेश कुमार तिवारी, राकेश, अरुण, डॉ. रतन, बृजेश, प्रदीप, रजत, प्रमोद, प्रवीण, आशीष, संदीप"}</p>
+                        </div>
+                      </div>
+                      <div className="family-closing-right">
+                        <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह आग्रह"}</p>
+                        <div className="family-members-group">
+                          <p className="family-member-name">{"अतुल, विशाल, रोहित, जितेन्द्र, निवेश, अपूर्व, आयुष, मानस, निलेश, मृदुल, ऋत्विक, आदि, ओम, आरव, सोम, एकांश, गौरी, रिद्धिमा"}</p>
+                        </div>
+                      </div>
                     </div>
                     <p className="family-collective">{"एवं समस्त तिवारी परिवार"}</p>
                   </>
