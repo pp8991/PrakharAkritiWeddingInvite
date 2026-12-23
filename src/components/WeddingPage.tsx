@@ -440,7 +440,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               return selectedEvents.map((event, index) => {
                 const isDay1 = event.date.includes("21");
                 const isDay2 = event.date.includes("22");
-                const dayLabel = isDay1 ? "Day 1" : isDay2 ? "Day 2" : "";
+                const dayLabel = isDay1 ? "Day 1" : (isDay2 && variant !== "main") ? "Day 2" : "";
                 const dayDate = isDay1 ? "21st February" : isDay2 ? "22nd February" : "";
                 const showDayHeader = dayLabel && dayLabel !== lastDay;
                 if (dayLabel) lastDay = dayLabel;
