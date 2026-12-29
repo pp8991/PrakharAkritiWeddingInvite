@@ -377,14 +377,14 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 {(variant === "complete" || variant === "main") ? (
                   <>
                     <div className="family-side">
-                      <p className="family-label">Bride&apos;s Family</p>
+                      <p className="family-label">Bride&apos;s Parents</p>
                       <p className="family-parents">Mr. Sudip Tiwari<br />&amp; Mrs. Minu Tiwari</p>
                       <p className="family-invite">Cordially invite you to celebrate the wedding of their beloved daughter</p>
                       <h3 className="family-name">Akriti Tiwari</h3>
                     </div>
                     <div className="family-separator"><span /><span /><span /></div>
                     <div className="family-side">
-                      <p className="family-label">Groom&apos;s Family</p>
+                      <p className="family-label">Groom&apos;s Parents</p>
                       <p className="family-parents">Mr. Santosh Kumar Pandey<br />&amp; Mrs. Uma Pandey</p>
                       <p className="family-invite">Joyfully invite you to celebrate the wedding of their beloved son</p>
                       <h3 className="family-name">Prakhar Pandey</h3>
@@ -393,14 +393,14 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 ) : (
                   <>
                     <div className="family-side">
-                      <p className="family-label">Groom&apos;s Family</p>
+                      <p className="family-label">Groom&apos;s Parents</p>
                       <p className="family-parents">Mr. Santosh Kumar Pandey<br />&amp; Mrs. Uma Pandey</p>
                       <p className="family-invite">Cordially invite you to celebrate the wedding of their beloved son</p>
                       <h3 className="family-name">Prakhar Pandey</h3>
                     </div>
                     <div className="family-separator"><span /><span /><span /></div>
                     <div className="family-side">
-                      <p className="family-label">Bride&apos;s Family</p>
+                      <p className="family-label">Bride&apos;s Parents</p>
                       <p className="family-parents">Mr. Sudip Tiwari<br />&amp; Mrs. Minu Tiwari</p>
                       <p className="family-invite">Joyfully invite you to celebrate the wedding of their beloved daughter</p>
                       <h3 className="family-name">Akriti Tiwari</h3>
@@ -420,7 +420,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               <GoldDashes />
               <p className="story-text">
                 Somewhere between destiny and dreams, two hearts found each other.
-                Today, with the blessings of the divine and our loved ones, we begin our forever.
+                Today, with the blessings of the divine and our loved ones, they begin their forever.
               </p>
               <blockquote className="story-quote">
                 {"“"}A beautiful journey of love, blessings, and togetherness.{"”"}
@@ -606,11 +606,11 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                 <Image src="/images/mandala.png" alt="Mandala" width={120} height={120} className="mandala-img" />
               </div>
               <p className="mantra-text">{"सखा सप्तपदा भव।"}</p>
-              <p className="label-green closing-promise">A PROMISE OF TOGETHERNESS</p>
+              <p className="label-green closing-promise">A SACRED UNION</p>
               <GoldDashes />
               <p className="blessing-hindi">
                 {"दो परिवारों का मिलन, दो दिलों का संगम,"}<br />
-                {"आपके आशीर्वाद से सजेगा हमारा हर आने वाला कल।"}
+                {"आपके आशीर्वाद से सजेगा इनका हर आने वाला कल।"}
               </p>
               <div className="closing-family">
                 <GoldDashes count={5} />
@@ -631,7 +631,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                       <div className="family-closing-right">
                         <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह आग्रह"}</p>
                         <div className="family-members-group">
-                          <p className="family-member-name">{"अंकित, अंकुर, अर्पित, हर्षित, आशु, सौरभ, चब्बी, चिनू, निष्ठा पाण्डेय, आद्या, अक्षत, आरना, निमेष एवं कौस्तुभ"}</p>
+                          <p className="family-member-name">{"अंकित, अंकुर, अर्पित, हर्षित, आशु, सौरभ, चब्बी, चिनू, निष्ठा पाण्डेय, आद्या, आरना, निमेष एवं कौस्तुभ"}</p>
                         </div>
                       </div>
                     </div>
@@ -651,7 +651,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
                       <div className="family-closing-right">
                         <p className="family-closing-label" style={{ marginTop: 20 }}>{"सस्नेह आग्रह"}</p>
                         <div className="family-members-group">
-                          <p className="family-member-name">{"अतुल, विशाल, रोहित, जितेन्द्र, निवेश, अपूर्व, आयुष, मानस, निलेश, मृदुल, ऋत्विक, आदि, ओम, आरव, सोम, एकांश, गौरी, रिद्धिमा"}</p>
+                          <p className="family-member-name">{"अतुल, रोहित, जीतू, निवेश, मानस, अपूर्व, निलेश, आयुष, शानू, रित्विक, आदि, ओम, आरव, सोम, गौरी, मिनी, रिद्धिमा, अवन"}</p>
                         </div>
                       </div>
                     </div>
@@ -662,7 +662,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
 
               <GoldDashes />
               <p className="blessing-footer">
-                {"आपकी उपस्थिति और आशीर्वाद हमारे इस नए सफ़र को और भी ख़ास बनाएँगे।"}
+                {"आपकी उपस्थिति और आशीर्वाद इनके इस नए सफ़र को और भी ख़ास बनाएँगे।"}
               </p>
             </Reveal>
           </footer>
