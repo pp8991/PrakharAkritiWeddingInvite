@@ -605,7 +605,7 @@ export default function WeddingPage({ variant }: { variant: Variant }) {
               <div className="closing-mandala">
                 <Image src="/images/mandala.png" alt="Mandala" width={120} height={120} className="mandala-img" />
               </div>
-              <p className="mantra-text">{"सखा सप्तपदा भव।"}</p>
+              <p className="mantra-text">{"समानी व आकूतिः समाना हृदयानि वः।"}</p>
               <p className="label-green closing-promise">A SACRED UNION</p>
               <GoldDashes />
               <p className="blessing-hindi">
