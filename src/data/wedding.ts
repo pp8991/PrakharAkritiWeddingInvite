@@ -44,7 +44,7 @@ export const wedding = {
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
       dressCode: "Traditional Festive Wear",
-      note: "The auspicious beginning of our journey together, sealed with blessings and love from both families.",
+      note: "The auspicious beginning of their journey together, sealed with blessings and love from both families.",
       image: "/images/event-roka.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
     },
@@ -55,8 +55,8 @@ export const wedding = {
       time: "4:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Shades of Green",
-      note: "Let the colours of mehendi paint our hearts with love and joy as we begin this beautiful celebration.",
+      dressCode: "Vibrant Greens & Floral Hues",
+      note: "Let the colours of mehendi fill every heart with love and joy as we celebrate this beautiful occasion.",
       image: "/images/event-mehndi.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
     },
@@ -67,7 +67,7 @@ export const wedding = {
       time: "8:00 PM Onwards",
       venue: "Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "Formal Suits & Cocktail Gowns \u{1F57A}\u{1F483}",
+      dressCode: "Shimmer and Shiny \u{1F57A}\u{1F483}",
       note: "An evening of celebration as two hearts and families come together with rings and blessings.",
       image: "/images/event-engagement.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
@@ -79,7 +79,7 @@ export const wedding = {
       time: "10:00 AM Onwards",
       venue: "Swimming Pool Area, Riddhi Siddhi Resorts",
       location: "Prayagraj",
-      dressCode: "South Indian Attire (Shades of Yellow, white, golden, beige, orange)",
+      dressCode: "South Indian Attire",
       note: "A South Indian twist on our North Indian celebrations! Get ready for haldi hues and marigold magic \u{1F33C}\u{1F49B}",
       image: "/images/event-haldi.jpg",
       mapUrl: "https://www.google.com/maps/search/?api=1&query=Riddhi+Siddhi+Resort+Prayagraj"
